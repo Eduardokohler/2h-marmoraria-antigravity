@@ -1,0 +1,27 @@
+/* ========================================
+   App Global Styles Extra
+   ======================================== */
+
+/* Selection */
+::selection {
+  background: var(--color-brand);
+  color: var(--color-white);
+}
+
+/* Custom Minimalist Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 0px; 
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}

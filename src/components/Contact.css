@@ -1,0 +1,77 @@
+/* ========================================
+   Contact Section (Dark Theme)
+   ======================================== */
+
+.contact {
+  /* uses dark-bg from index.css */
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.contact__header {
+  margin-bottom: 100px;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.contact__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all var(--transition-base);
+  padding: 32px 16px;
+}
+
+.contact__card:hover {
+  transform: translateY(-8px);
+}
+
+.contact__card-icon {
+  color: var(--color-brand);
+  margin-bottom: 24px;
+  transition: transform var(--transition-base);
+}
+
+.contact__card:hover .contact__card-icon {
+  transform: scale(1.1);
+}
+
+.contact__card-title {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 8px;
+}
+
+.contact__card-value {
+  display: block;
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--color-white);
+  line-height: 1.6;
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 1024px) {
+  .contact__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 64px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}

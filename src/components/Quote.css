@@ -1,0 +1,221 @@
+/* ========================================
+   Quote Section (Minimalist Input Form)
+   ======================================== */
+
+.quote__wrapper {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 120px;
+  align-items: start;
+}
+
+/* Info Side */
+.quote__title {
+  color: var(--text-primary);
+  margin-bottom: 32px;
+}
+
+.quote__divider {
+  width: 60px;
+  height: 1px;
+  background: var(--color-brand);
+  margin-bottom: 40px;
+}
+
+.quote__text {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 48px;
+  font-weight: 300;
+  max-width: 480px;
+}
+
+.quote__features {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.quote__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.quote__feature-line {
+  width: 16px;
+  height: 1px;
+  background: var(--text-secondary);
+  margin-top: 12px;
+}
+
+.quote__feature strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.quote__feature span {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* Form */
+.quote__form-wrapper {
+  background: var(--color-white);
+  padding: 80px 64px;
+  box-shadow: 20px 20px 60px rgba(0,0,0,0.03);
+  position: relative;
+}
+
+/* Super clean float label look for placeholder acting as label when focus */
+.quote__field {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.quote__field label {
+  position: absolute;
+  top: -16px;
+  left: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  opacity: 0;
+  transition: all var(--transition-fast);
+  pointer-events: none;
+}
+
+.quote__field input:focus + label,
+.quote__field input:not(:placeholder-shown) + label,
+.quote__field textarea:focus + label,
+.quote__field textarea:not(:placeholder-shown) + label {
+  opacity: 1;
+  transform: translateY(-4px);
+  color: var(--color-brand);
+}
+
+.quote__field input,
+.quote__field select,
+.quote__field textarea {
+  width: 100%;
+  padding: 16px 0;
+  border: none;
+  border-bottom: 1px solid var(--border-light);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 300;
+  transition: border-color var(--transition-fast);
+  outline: none;
+  border-radius: 0; /* Remove iOS rounding */
+}
+
+/* Hide placeholder when focused for custom animation */
+.quote__field input:focus::placeholder,
+.quote__field textarea:focus::placeholder {
+  color: transparent;
+}
+
+.quote__field input:focus,
+.quote__field select:focus,
+.quote__field textarea:focus {
+  border-bottom-color: var(--color-brand);
+}
+
+.quote__field input::placeholder,
+.quote__field textarea::placeholder,
+.quote__field select:invalid {
+  color: var(--text-tertiary);
+}
+
+.quote__field select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23a0a0a0' stroke-width='1.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  padding-right: 32px;
+  cursor: pointer;
+  color: var(--text-tertiary); /* Default state for select */
+}
+
+.quote__field select:focus {
+  color: var(--text-primary);
+}
+
+.quote__field textarea {
+  resize: vertical;
+  min-height: 48px;
+}
+
+.quote__field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.quote__submit {
+  width: 100%;
+  margin-top: 32px;
+}
+
+/* Success State */
+.quote__success {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 40px 0;
+}
+
+.quote__success-icon {
+  color: var(--color-brand);
+  margin-bottom: 24px;
+}
+
+.quote__success h3 {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.quote__success p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 40px;
+  max-width: 320px;
+  font-weight: 300;
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 1024px) {
+  .quote__wrapper {
+    grid-template-columns: 1fr;
+    gap: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .quote__form-wrapper {
+    padding: 48px 24px;
+  }
+
+  .quote__field-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

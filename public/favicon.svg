@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="hsl(7, 51%, 42%)"/>
+  <text x="32" y="28" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-weight="800" font-size="22" fill="white">2H</text>
+  <text x="32" y="46" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-weight="400" font-size="8" fill="rgba(255,255,255,0.85)" letter-spacing="2">MARMORARIA</text>
+</svg>
